@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Build files
+build/
+dist/
+*.spec
+
+# Dataset Generated Files
+dataset/images/train/
+dataset/images/val/
+dataset/labels/train/
+dataset/labels/val/
+
+# Progress Files
+dataset/.progress.json
+dataset/.session_log.json
+
+# Reports
+dataset/annotation_report.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# Generated YAML (optional)
+# dataset/data.yaml
